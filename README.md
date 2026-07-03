@@ -1,16 +1,16 @@
-## Hi there 👋
+# Ali Abdulrazzak
 
-<!--
-**Ali-932/Ali-932** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend-focused software engineer working mainly with Python and Go.
+I care about systems that stay simple under load. Currently interested
+in distributed systems and AI agent tooling.
 
-Here are some ideas to get you started:
+Open to backend roles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Some of my public work:
+
+- [webhook-relay](https://github.com/Ali-932/webhook-relay) — self-hosted webhook relay on Cloudflare Workers. No tunnel, no inbound ports.
+- [hyprfork](https://github.com/Ali-932/hyprfork) — fork a running Claude Code session into a new terminal. One keypress.
+- [pycewl](https://github.com/Ali-932/pycewl) — CeWL-style wordlist generator in Python.
+- [MangaStore](https://www.mangastore1.com) — e-commerce site I run in production. Django, on AWS.
+
+Reach me: aliwathik932@gmail.com · [LinkedIn](https://www.linkedin.com/in/ali-al-obaidi/)
